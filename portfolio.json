@@ -1,0 +1,23 @@
+[
+    {
+        "data": "2025-10-29T21:52:24.500672",
+        "typ": "kupno",
+        "waluta": "BTC",
+        "ilosc": 0.1,
+        "cena_za_sztuke": 150000.0
+    },
+    {
+        "data": "2025-10-29T21:52:24.501108",
+        "typ": "kupno",
+        "waluta": "BTC",
+        "ilosc": 0.05,
+        "cena_za_sztuke": 160000.0
+    },
+    {
+        "data": "2025-10-29T21:52:24.501837",
+        "typ": "sprzedaz",
+        "waluta": "BTC",
+        "ilosc": 0.1,
+        "cena_za_sztuke": 170000.0
+    }
+]
